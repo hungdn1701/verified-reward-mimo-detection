@@ -1,0 +1,11 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy==2.4.6
+scipy==1.17.1
+matplotlib==3.11.0
+torch==2.12.1+cpu
+gymnasium==1.2.3
+stable-baselines3==2.8.0
+cloudpickle==3.1.2
+pytest
+setuptools>=68.0
+wheel

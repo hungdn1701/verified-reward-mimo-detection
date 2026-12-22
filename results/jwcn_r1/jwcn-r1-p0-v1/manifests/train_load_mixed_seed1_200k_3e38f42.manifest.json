@@ -1,0 +1,105 @@
+{
+  "artifact_paths": {
+    "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_load_mixed_seed1_200k_3e38f42.json",
+    "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_load_mixed_seed1_200k_3e38f42.dependencies.txt",
+    "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed1_200k_3e38f42.model.zip",
+    "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed1_200k_3e38f42.training.json"
+  },
+  "cell": {
+    "dqn": {
+      "batch_size": 64,
+      "buffer_size": 50000,
+      "exploration_final_eps": 0.05,
+      "exploration_fraction": 0.3,
+      "exploration_initial_eps": 1.0,
+      "gamma": 0.0,
+      "gradient_steps": 1,
+      "learning_rate": 0.0001,
+      "learning_starts": 1000,
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      },
+      "target_update_interval": 500,
+      "train_freq": 4
+    },
+    "episode_steps": 100,
+    "system": {
+      "channel_models": [
+        "rayleigh",
+        "umi_nlos",
+        "umi_los"
+      ],
+      "covariance_mode": "diagonal",
+      "n_code": 48,
+      "n_rx": 16,
+      "sigma2_e_range": [
+        0.0,
+        1.5
+      ],
+      "snr_db_range": [
+        -5.0,
+        10.0
+      ]
+    },
+    "timesteps": 200000,
+    "training_seed": 1,
+    "variant": {
+      "crc_width": 16,
+      "history_mode": "verified",
+      "label": "DQN verified reward and history with mixed user load",
+      "mixed_load": true,
+      "n_tx_values": [
+        4,
+        8,
+        12
+      ],
+      "reward_mode": "verified",
+      "serves_protocol_arms": [
+        "mixed_load"
+      ],
+      "variant_id": "load_mixed"
+    }
+  },
+  "command": [
+    "/root/dqn-quandd-eval/.venv/bin/python",
+    "scripts/run_jwcn_r1_training.py",
+    "--variant",
+    "load_mixed",
+    "--seed",
+    "1",
+    "--timesteps",
+    "200000",
+    "--verbose",
+    "0",
+    "--run-id",
+    "train_load_mixed_seed1_200k_3e38f42"
+  ],
+  "dependency_lock_hash": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+  "dirty_worktree": false,
+  "end_utc": "2026-08-25T07:37:09Z",
+  "evaluation_seed": null,
+  "git_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+  "hostname": "0e984ead-537a-4c07-9529-ed40cd1a9594",
+  "packet_counts": {
+    "attempted": 200000,
+    "completed": 200000,
+    "completed_episodes": 2000
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "python_version": "3.11.9",
+  "run_id": "train_load_mixed_seed1_200k_3e38f42",
+  "run_kind": "dqn_training",
+  "sha256": {
+    "aggregate": "42f38a502b19d13fc4348ea913b2a20ff8404480c7cfc12bc34f7ffec82da313",
+    "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+    "model": "d456609956cbcfec07971bff1f146991334d1560faccc9484ab91fe3b82058b6",
+    "raw": "5a919f065591dac95b99addaf0ee3bf8a0f71aa0336da01526b0666237492e70"
+  },
+  "smoke": false,
+  "start_utc": "2026-08-25T05:55:51Z",
+  "training_seed": 1
+}

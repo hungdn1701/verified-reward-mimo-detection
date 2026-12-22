@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "render_id": "jwcn-r1-rp1-v1",
+  "frozen_utc_date": "2026-08-25",
+  "source_commit": "9dec585754f054bb31c4f627f6e081158debb73f",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "evaluation_plan_id": "jwcn-r1-e1-v1",
+  "evaluation_plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+  "analysis_id": "jwcn-r1-a1-v1",
+  "analysis_plan_sha256": "793d2d61e68010ebe173f7000f31be63a4570b77fbaa99fea41b046af47de77b",
+  "input_gate": {
+    "complete_analysis_report_required": true,
+    "semantic_validation_complete_required": true,
+    "manual_numeric_transcription_used_must_be": false,
+    "analysis_report_sha256_required": true
+  },
+  "output_roots": {
+    "immutable_paper_assets": "results/jwcn_r1/jwcn-r1-p0-v1/paper_assets/jwcn-r1-rp1-v1",
+    "manuscript_tables": "paper/generated/jwcn_r1",
+    "manuscript_figures": "paper/figures"
+  },
+  "full_reviewer_exports": [
+    {
+      "output_id": "R1.2_numerical_controls",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true
+    },
+    {
+      "output_id": "R1.5_mmse_comparison",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true
+    },
+    {
+      "output_id": "R2.1_receiver_covariance_sensitivity",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true,
+      "retain_all_paired_contrasts": true
+    },
+    {
+      "output_id": "R2.3_dynamic_load",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true
+    },
+    {
+      "output_id": "R2.4_crc_overhead",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true
+    },
+    {
+      "output_id": "R2.5_measured_work",
+      "formats": ["canonical_json", "csv"],
+      "retain_all_rows": true
+    }
+  ],
+  "main_tables": [
+    {
+      "asset_id": "primary_v8_minus_mmse_tps",
+      "source": "primary_hypothesis_family",
+      "retain_all_hypotheses": true,
+      "columns": [
+        "hypothesis_id",
+        "left_point_estimate",
+        "right_point_estimate",
+        "paired_difference",
+        "paired_ci",
+        "raw_p_value",
+        "holm_adjusted_p_value"
+      ]
+    },
+    {
+      "asset_id": "core_mmse_comparison",
+      "source_output_id": "R1.5_mmse_comparison",
+      "row_selector": {
+        "policy_ids": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": [
+        "tps",
+        "coded_ber",
+        "mean_action_cost_per_packet",
+        "mean_detector_calls_per_packet",
+        "mean_bp_inner_iterations_per_packet"
+      ],
+      "retain_every_selected_row": true
+    },
+    {
+      "asset_id": "crc_overhead",
+      "source_output_id": "R2.4_crc_overhead",
+      "row_selector": {
+        "policy_ids": [
+          "dqn_crc6",
+          "dqn_crc8",
+          "dqn_v8",
+          "fixed_crc6_a0",
+          "fixed_crc8_a0",
+          "fixed_v8_a0"
+        ],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": [
+        "data_payload_success_rate",
+        "vsr",
+        "false_accept_data_rate",
+        "positive_reward_rate",
+        "mean_action_cost_per_packet",
+        "mean_bp_inner_iterations_per_packet"
+      ],
+      "include_block_layout": true,
+      "include_exact_false_accept_bounds": true,
+      "retain_every_selected_row": true
+    }
+  ],
+  "main_figures": [
+    {
+      "asset_id": "ber_snr",
+      "source_output_id": "R1.2_numerical_controls",
+      "row_selector": {
+        "policy_ids": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+        "channel_models": ["rayleigh"],
+        "sigma2_e": [0.0],
+        "snr_db": [-5, -3, -1, 1, 3, 5, 7, 9, 11, 13, 15],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": ["coded_ber"],
+      "x": "snr_db",
+      "y_scale": "log",
+      "show_95_percent_intervals": true,
+      "retain_every_selected_row": true
+    },
+    {
+      "asset_id": "receiver_covariance_sensitivity",
+      "source_output_id": "R2.1_receiver_covariance_sensitivity",
+      "paired_contrast_selector": {
+        "descriptors": [
+          "colored_minus_diagonal",
+          "scalar_minus_diagonal"
+        ],
+        "policy_ids": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8]
+      },
+      "endpoints": ["tps", "coded_ber"],
+      "show_95_percent_intervals": true,
+      "show_zero_reference": true,
+      "significance_markers": false,
+      "retain_every_selected_contrast": true
+    },
+    {
+      "asset_id": "dynamic_load",
+      "source_output_id": "R2.3_dynamic_load",
+      "row_selector": {
+        "policy_ids": [
+          "dqn_v8",
+          "dqn_load_mixed",
+          "fixed_v8_a0",
+          "fixed_v8_a4"
+        ],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [4, 6, 8, 12],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": ["tps", "mean_bp_inner_iterations_per_packet"],
+      "x": "n_tx",
+      "mark_held_out_n_tx": 6,
+      "show_95_percent_intervals": true,
+      "retain_every_selected_row": true
+    },
+    {
+      "asset_id": "crc_overhead",
+      "source_output_id": "R2.4_crc_overhead",
+      "row_selector": {
+        "policy_ids": [
+          "dqn_crc6",
+          "dqn_crc8",
+          "dqn_v8",
+          "fixed_crc6_a0",
+          "fixed_crc8_a0",
+          "fixed_v8_a0"
+        ],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": [
+        "data_payload_success_rate",
+        "positive_reward_rate",
+        "false_accept_data_rate"
+      ],
+      "x": "crc_bits",
+      "show_95_percent_intervals": true,
+      "show_exact_false_accept_upper_bound": true,
+      "retain_every_selected_row": true
+    },
+    {
+      "asset_id": "executed_work_by_load",
+      "source_output_id": "R2.5_measured_work",
+      "row_selector": {
+        "policy_ids": ["dqn_load_mixed", "fixed_v8_a0", "fixed_v8_a4"],
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [4, 6, 8, 12],
+        "covariance_modes": ["diagonal"]
+      },
+      "endpoints": [
+        "mean_detector_calls_per_packet",
+        "mean_bp_inner_iterations_per_packet"
+      ],
+      "reset_fields": [
+        "condition_number_svd_calls",
+        "pilot_residual_evaluations",
+        "pilot_receiver_model_builds"
+      ],
+      "x": "n_tx",
+      "show_95_percent_intervals": true,
+      "retain_every_selected_row": true
+    }
+  ],
+  "formatting": {
+    "rate_display": "percent",
+    "rate_decimal_places": 1,
+    "ber_significant_digits": 2,
+    "work_decimal_places": 2,
+    "confidence_interval_style": "point [lower, upper]",
+    "p_value_significant_digits": 3,
+    "p_value_floor_display": "<1e-3",
+    "bold_or_shade_winner": false,
+    "outcome_dependent_row_filtering_allowed": false,
+    "manual_numeric_transcription_allowed": false
+  },
+  "interpretation_boundaries": [
+    "Main-asset selectors were frozen before the complete evaluation report existed.",
+    "Every declared reviewer row and receiver-mode contrast is retained in immutable full exports.",
+    "No asset selector depends on effect sign, interval width, p-value, rank, or apparent winner.",
+    "Colored and scalar receiver contrasts are descriptive and receive no significance markers.",
+    "Operation counts are not converted to latency, energy, or hardware power."
+  ]
+}

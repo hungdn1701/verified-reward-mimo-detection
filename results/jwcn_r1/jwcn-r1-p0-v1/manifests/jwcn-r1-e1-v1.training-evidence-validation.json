@@ -1,0 +1,394 @@
+{
+  "complete": true,
+  "model_count": 18,
+  "models": [
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc6_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc6_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "a58b1cf4c0de1d2337a8c1411de3fbc308a8011d92203f2c783088d7365f8c3a",
+      "run_id": "train_crc6_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "ba4ab0559109a8d6e12c73ccedb151bc50eac5fb6a4cb50765014eebe9471f25",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "ffc2459654d777b5f846a22ed2495a53517990edda4690ae387ee74819410be1",
+        "raw": "674ee8af8d10260b71bc08c6988a336fe7e25be752f8561b8f7206aa0b18ec9b"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc6"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc6_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc6_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "8fe1bbd5c30671dc2f95ee0a19249202f5dfdbabc558d6201ea7f6ab444a4b2e",
+      "run_id": "train_crc6_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "3a22b6b14abfa3b292b1b0816ea809b700d088e3aa799e6120c9a5b594d21bba",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "aa2d3f46eaf7e24c507dc6f7f7d21cd57e5090cd74fca9b55578bab4f426ab1c",
+        "raw": "cb94257c07405a8f86e4a9fa6fefb92c16a3d091fcbd5905d734e9defe563b57"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc6"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc6_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc6_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc6_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "f0e9376cefb25651fd3f00bcc648a9636ee95098021d869361d72f2722866395",
+      "run_id": "train_crc6_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "6360bb7540193ca70d0b89e016dcdb47a8bb13ad76dbd52093ff1c9642ff7e7d",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "a2ec238fd19fc55c60d81bcbb67f2f2a0e4e5cde64acfe77d96100b909965d4d",
+        "raw": "3f942a65537bf9ca6358bb3c17c47a9b98a5005708a7c4ff3e6a3b10a673eccc"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc6"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc8_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc8_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "083bdd37abe3a0b2d90ba5720c83da13a6128e8bb118431e94fa41580f6a831b",
+      "run_id": "train_crc8_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "5aa3751f0c1a1f162a6bb1caa886d56df24ce885836e952de088f28a59482340",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "dc4a1f23775598cde5ddb033c1dc10b1f772b1f30bc19f4648ede65db14caa86",
+        "raw": "0218f6f19838aeb1c98cfbf18ac50ed61f462c16d61ba13bab2d4d9a2cc3ed86"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc8_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc8_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "3f1f6b65048d7c26aa388aa1587f6302a740bdbb3c06612b4b1dfb561fdacbce",
+      "run_id": "train_crc8_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "cf229cf3f548575939ca973d466ad18554a491dc9e6f07680603281e6f173804",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "dbbafabfbbfa8e8840a31e4c1615f811fbac6920e546c56affe129c288308b7b",
+        "raw": "1daacaf02c150b018f1a38866080521af6015e3d86dc056491498e6b7cad6aaf"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_crc8_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_crc8_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_crc8_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "d1da4c4a804106c73216c11767b864236e50e75ce94f3e8a44b8b3eaabd69ad1",
+      "run_id": "train_crc8_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "9d7da1496f3998909ac51f6622845226bcecd49f18d8229cb8494f6d9a5837a8",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "be89e8304445e9112dd097cd3b4081823195fd78d0d6ef7a718fe3a225c5051e",
+        "raw": "0ca8cee05672954ba7a1363d038e0548ff5e5735406e308dd47a859093f0bf65"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "crc8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_load_mixed_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_load_mixed_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "eee9a4af976c98c904587eb09a04fd7df7ba8ba9cff4dec418a50f8390b0fa7f",
+      "run_id": "train_load_mixed_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "4ec0895235243683f40551a42315979628f842fa69728f78aa2ecc5bb5fe6b7f",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "10b6ee075b4a0d8117edf389d0ea60452941263de983b7f53a115a71acf36619",
+        "raw": "f9c0d2e2f3573d075bc73b7ef30f586077c55b3913cb143b78b66b774e6ebce1"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "load_mixed"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_load_mixed_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_load_mixed_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "94b093a118aa5b553d1af68fbbcc1ff966ffef12bce8e91534eb3be78456ec66",
+      "run_id": "train_load_mixed_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "42f38a502b19d13fc4348ea913b2a20ff8404480c7cfc12bc34f7ffec82da313",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "d456609956cbcfec07971bff1f146991334d1560faccc9484ab91fe3b82058b6",
+        "raw": "5a919f065591dac95b99addaf0ee3bf8a0f71aa0336da01526b0666237492e70"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "load_mixed"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_load_mixed_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_load_mixed_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_load_mixed_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "b760af5fdfe37959615306e87fff1325e2d18a1cb993deb56623087828a1a9d7",
+      "run_id": "train_load_mixed_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "2e662ce28d493cc105b5334924e63c1afc0f274c86036dcdd841aedb524384b0",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "d1349dd4702fa0af9ccb8ffb50b2db6002ddaa9ef8fecc3ddf6cebc7d286bd30",
+        "raw": "71f8964044e6a688ce5fb480575b937a143c099df0e77bd5c4fea71ac019542b"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "load_mixed"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_s8c_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_s8c_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "5f711714aee48e27b8e74a50377261711be3a05056e41a225d1877ba25afad7f",
+      "run_id": "train_s8c_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "790d5fe2c9dc851c8dc085cc8604a19e47790b7e3819cfdfdeab7da66ee8979e",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "2072533025e59536d7125aaed5c92599c9544214c105f1a80e7deb01726f2bab",
+        "raw": "61ede3d28492c7395dbf36ee214b03bc9a3c9417f3c003c7d4428c79ea1fca38"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "s8c"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_s8c_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_s8c_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "8e30c562927475f5e0bda798ec29b73d3f710686f8b63b1a62e4ade988d4d14e",
+      "run_id": "train_s8c_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "5b32824a0a35cf8b526fe34432dea513169bb12ebf85b4ecdc7e4b999c4fcbe9",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "96d4fad1ea6feebc60a97e5979d589594fcbba97d895a7aa11e33356fb10c45e",
+        "raw": "0b2b9ef20c3f8a64f8ead1e68c36a4a1c360db19e559dc22cd9d8aec3f01717e"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "s8c"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_s8c_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_s8c_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_s8c_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "7a8849a5d30e53a915ff74043ed2015a00e906da667a50a83c06c77cb8b506df",
+      "run_id": "train_s8c_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "7157090b9f65c70dc60c44d0a9d16e181a08586422902aedd7bbe7670151e5df",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "16e4395066a73be31786a7fcd7b2f505d3cd2c0f46ffe54f7b6ee41657487daa",
+        "raw": "474200fb665ef74ce51dc3ebb8dbfeddd6f94de4774cd4ee6ca28f2f58de0089"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "s8c"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "c88f80b38d3acd180b53dcc1b31a82fc217eb16020d857358cbeafe533d8cb5a",
+      "run_id": "train_v8_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "ea097fd13c2beb81eea7dfdc87adfe2dac458e1e551799fb20c0c77ce2a027c1",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "2af2531be36a98f4bc96bd5860452e27e970f62e3bc41fb99ac2bb3beac32248",
+        "raw": "53f3fb9e3c313e457dc8433af8568e01efc1eabcc223b27ae9905cc1c738b124"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "d10ee0dfeb2f1980d4dbf917b2cfd83f60d11b3e432525d7315468ae85a3caaa",
+      "run_id": "train_v8_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "4588d9d2cff611cf0c8287076d90d0c432d556ad858462d229e5ac092acd6f46",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "00fd48adcdec81c772c3a5f6ffdcaae41ed2365103c1722216cd620e46cfe1dc",
+        "raw": "db18f619a666886753e92924ff779be679977973be92999438be70c5cbc43274"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "ac76761c10a7b85f8dac03e6dd35be853817e6f46e7c994e18f1795ab3b99219",
+      "run_id": "train_v8_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "afc9d4adff5702bdf50144ac91abe395cac8a362570fa4307d3ebe39aa064c63",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "8090a7b7c3900d4a7c88ff4670b8e1354b89661a6675dc7fa350a1082bed21b2",
+        "raw": "c422896e4bb35b98d15ec88538d6cbc2337e46a995b23179de572d7440f36ad6"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8r_seed0_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8r_seed0_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed0_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed0_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "697b06c5d1518567e7bf1582c347f8794fd67bb2fb5d4e1705b0be964b98947a",
+      "run_id": "train_v8r_seed0_200k_3e38f42",
+      "sha256": {
+        "aggregate": "dfd6a7cd6b06bd9fa913b22fb9f9dbb283b8e35865a3839d02cb9aa047771e73",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "4366db983b47833bf47b1ec79a95cefafbb434ddd38e605847e3bdb17436e71b",
+        "raw": "e5eb91e31df8997600a78863b569c15fab45c26cf840425d60cd25cec95f5e54"
+      },
+      "timesteps": 200000,
+      "training_seed": 0,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8r"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8r_seed1_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8r_seed1_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed1_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed1_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "749963893725eec6bb86b2fe94d27d7e6fa6ec6cb2530e6db95f59ec9a362a7c",
+      "run_id": "train_v8r_seed1_200k_3e38f42",
+      "sha256": {
+        "aggregate": "609f5474395cf42993aa6a41b13dab33c0b5adca32105b5d919d9c25814d983c",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "a6af28981f45c83a0507ec372715cdb2851c2bb70a8d6d425fddeca1d2a96de5",
+        "raw": "83b19affdda56d50111f6f57fdb3064d6c29c069d047312ab084e81a427ee426"
+      },
+      "timesteps": 200000,
+      "training_seed": 1,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8r"
+    },
+    {
+      "artifact_paths": {
+        "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/train_v8r_seed2_200k_3e38f42.json",
+        "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8r_seed2_200k_3e38f42.dependencies.txt",
+        "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed2_200k_3e38f42.model.zip",
+        "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8r_seed2_200k_3e38f42.training.json"
+      },
+      "completed_episodes": 2000,
+      "manifest_sha256": "47954d9d779e96b3ffa78aa81408e474390b485b0040be47eed0c96dc8dbc28c",
+      "run_id": "train_v8r_seed2_200k_3e38f42",
+      "sha256": {
+        "aggregate": "8699a9f159f89078ec0c2008527103f7c3cfb7f9c46697f90bc8c02bc73a8652",
+        "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+        "model": "4b69eb7fdc5c0551e9950399b70dbdbea3f4e1d9279dcc105bc02f3a0095e555",
+        "raw": "f163aa130dfaa88af98159854fbb569bbaa0750ecad25e962bcfb0bedc8d1ba1"
+      },
+      "timesteps": 200000,
+      "training_seed": 2,
+      "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+      "variant_id": "v8r"
+    }
+  ],
+  "plan_id": "jwcn-r1-e1-v1",
+  "plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "report_digest_path": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/jwcn-r1-e1-v1.training-evidence-validation.json.sha256",
+  "report_path": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/jwcn-r1-e1-v1.training-evidence-validation.json",
+  "schema_version": 1,
+  "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+  "validation_source_clean_before_report": true,
+  "validation_source_commit": "0351b1123734f760ec7d82b5bb995efe1c2b2103"
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "analysis_id": "jwcn-r1-a1-v1",
+  "frozen_utc_date": "2026-08-25",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "evaluation_plan_id": "jwcn-r1-e1-v1",
+  "evaluation_plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+  "evidence_gate": {
+    "complete_evaluation_matrix_required": true,
+    "raw_episode_evidence_required": true,
+    "aggregate_cross_check_required": true,
+    "legacy_artifacts_admissible": false,
+    "manual_numeric_transcription_allowed": false
+  },
+  "estimation": {
+    "confidence": 0.95,
+    "episode_is_resampling_cluster": true,
+    "packet_iid_intervals_allowed": false,
+    "learned_policy_point_estimate": "equal_mean_over_three_training_seed_estimates_each_pooling_all_declared_evaluation_streams",
+    "learned_policy_interval": "student_t_over_three_training_seed_estimates",
+    "fixed_policy_point_estimate": "equal_mean_over_three_evaluation_seed_estimates",
+    "fixed_policy_interval": "student_t_over_three_evaluation_seed_estimates",
+    "paired_difference_orientation": "left_minus_right",
+    "paired_learned_episode_value": "mean_over_matched_training_seed_episode_values_before_pairing",
+    "paired_interval": "episode_cluster_bootstrap_within_cell_and_evaluation_seed",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2082786093,
+    "primary_test": "two_sided_one_sample_student_t_over_three_training_seed_paired_estimates",
+    "primary_multiplicity": "holm",
+    "primary_alpha": 0.05,
+    "learned_false_accept_interval": "two_sided_clopper_pearson_per_training_seed_with_maximum_upper_bound_reported",
+    "fixed_false_accept_interval": "two_sided_clopper_pearson_over_declared_evaluation_streams"
+  },
+  "episode_endpoints": {
+    "tps": "true coded-block success fraction",
+    "information_block_success_rate": "true 24-bit information-field success fraction",
+    "data_payload_success_rate": "true user-data success fraction before CRC",
+    "vsr": "zero syndrome and decoded CRC pass fraction",
+    "scr": "zero-syndrome fraction",
+    "coded_ber": "coded-bit errors divided by 48 times packets",
+    "information_ber": "information-bit errors divided by 24 times packets",
+    "data_ber": "data-bit errors divided by data bits times packets",
+    "false_accept_rate": "verified passes with coded-block error divided by packets",
+    "false_accept_information_rate": "verified passes with information-field error divided by packets",
+    "false_accept_data_rate": "verified passes with user-data error divided by packets",
+    "syndrome_alias_rate": "zero syndromes with coded-block error divided by packets",
+    "positive_reward_rate": "positive rewards divided by packets",
+    "mean_reward_per_packet": "reward sum divided by packets",
+    "mean_action_cost_per_packet": "executed action-cost sum divided by packets",
+    "mean_detector_calls_per_packet": "executed detector calls divided by packets",
+    "mean_bp_passes_per_packet": "executed BP passes divided by packets",
+    "mean_bp_inner_iterations_per_packet": "executed BP inner iterations divided by packets"
+  },
+  "primary_hypothesis_family": {
+    "family_id": "core_v8_minus_fixed_mmse_tps",
+    "endpoint": "tps",
+    "left_policy": {"kind": "dqn", "variant": "v8"},
+    "right_policy": {"kind": "fixed", "variant": "v8", "action": 0},
+    "alternative": "two_sided",
+    "cells": [
+      {"hypothesis_id": "rayleigh_s0p1", "channel_model": "rayleigh", "sigma2_e": 0.1, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"},
+      {"hypothesis_id": "rayleigh_s1", "channel_model": "rayleigh", "sigma2_e": 1.0, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"},
+      {"hypothesis_id": "umi_nlos_s0p1", "channel_model": "umi_nlos", "sigma2_e": 0.1, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"},
+      {"hypothesis_id": "umi_nlos_s1", "channel_model": "umi_nlos", "sigma2_e": 1.0, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"},
+      {"hypothesis_id": "umi_los_s0p1", "channel_model": "umi_los", "sigma2_e": 0.1, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"},
+      {"hypothesis_id": "umi_los_s1", "channel_model": "umi_los", "sigma2_e": 1.0, "snr_db": 5.0, "n_tx": 8, "covariance_mode": "diagonal"}
+    ]
+  },
+  "reviewer_outputs": [
+    {
+      "output_id": "R1.2_numerical_controls",
+      "evaluation_groups": ["core_primary", "ber_snr"],
+      "policies": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+      "endpoints": ["tps", "vsr", "scr", "coded_ber"],
+      "retain_all_declared_rows": true
+    },
+    {
+      "output_id": "R1.5_mmse_comparison",
+      "evaluation_groups": ["core_primary", "sigma_sensitivity_increment", "ber_snr"],
+      "policies": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+      "endpoints": ["tps", "coded_ber", "mean_action_cost_per_packet", "mean_detector_calls_per_packet", "mean_bp_inner_iterations_per_packet"],
+      "retain_all_declared_rows": true
+    },
+    {
+      "output_id": "R2.1_receiver_covariance_sensitivity",
+      "evaluation_groups": ["core_primary", "receiver_sensitivity_increment"],
+      "policies": ["dqn_v8", "fixed_v8_a0", "fixed_v8_a4"],
+      "paired_modes": ["colored_minus_diagonal", "scalar_minus_diagonal"],
+      "endpoints": ["tps", "vsr", "coded_ber", "mean_detector_calls_per_packet", "mean_bp_inner_iterations_per_packet"],
+      "retain_all_declared_rows": true
+    },
+    {
+      "output_id": "R2.3_dynamic_load",
+      "evaluation_groups": ["dynamic_load"],
+      "policies": ["dqn_v8", "dqn_load_mixed", "fixed_v8_a0", "fixed_v8_a4"],
+      "loads": [4, 6, 8, 12],
+      "held_out_load": 6,
+      "endpoints": ["tps", "vsr", "coded_ber", "mean_action_cost_per_packet", "mean_detector_calls_per_packet", "mean_bp_inner_iterations_per_packet"],
+      "retain_all_declared_rows": true
+    },
+    {
+      "output_id": "R2.4_crc_overhead",
+      "evaluation_groups": ["crc_overhead"],
+      "learned_variants": ["crc6", "crc8", "v8"],
+      "fixed_mmse_variants": ["crc6", "crc8", "v8"],
+      "crc_widths": [6, 8, 16],
+      "data_bits": [18, 16, 8],
+      "endpoints": ["tps", "information_block_success_rate", "data_payload_success_rate", "vsr", "false_accept_rate", "false_accept_information_rate", "false_accept_data_rate", "positive_reward_rate", "mean_reward_per_packet", "mean_action_cost_per_packet", "mean_bp_inner_iterations_per_packet"],
+      "retain_all_declared_rows": true
+    },
+    {
+      "output_id": "R2.5_measured_work",
+      "evaluation_groups": ["core_primary", "dynamic_load"],
+      "report_all_recorded_packet_and_reset_counters": true,
+      "hardware_latency_or_energy_inference_allowed": false,
+      "retain_all_declared_rows": true
+    }
+  ],
+  "interpretation_boundaries": [
+    "All six primary hypotheses are reported regardless of sign or significance.",
+    "Secondary contrasts are descriptive with confidence intervals; they are not promoted to multiplicity-controlled discoveries.",
+    "No packet-count pseudo-replication is used for learned-policy uncertainty or primary tests.",
+    "K=6 is the only held-out mixed-load evaluation point; no load claim extends beyond K in {4,6,8,12}.",
+    "SNR values above 10 dB are extrapolation cells and are labeled as such.",
+    "Operation counters do not establish hardware latency, energy, or power consumption.",
+    "If fixed MMSE dominates, the result is retained and the contribution is narrowed rather than reframed as superiority."
+  ]
+}

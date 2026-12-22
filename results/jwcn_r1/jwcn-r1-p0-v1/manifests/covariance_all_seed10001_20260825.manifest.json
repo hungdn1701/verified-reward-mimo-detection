@@ -1,0 +1,61 @@
+{
+  "artifact_paths": {
+    "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/covariance_all_seed10001_20260825.json",
+    "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/covariance_all_seed10001_20260825.dependencies.txt",
+    "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/covariance_all_seed10001_20260825.json"
+  },
+  "cell": {
+    "channel_realizations_per_cell": 100,
+    "channels": [
+      "rayleigh",
+      "umi_nlos",
+      "umi_los"
+    ],
+    "evaluation_seed": 10001,
+    "input_samples_per_channel": 20000,
+    "matched_gaussian_and_qpsk_second_moments": true,
+    "matrices_included": true,
+    "n_rx": 16,
+    "n_tx": 8,
+    "noise_variance": 0.31622776601683794,
+    "snr_db": 5.0
+  },
+  "command": [
+    "C:\\Users\\mam\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "scripts/run_jwcn_r1_covariance.py",
+    "--channels",
+    "rayleigh,umi_nlos,umi_los",
+    "--channel-realizations",
+    "100",
+    "--input-samples",
+    "20000",
+    "--evaluation-seed",
+    "10001",
+    "--run-id",
+    "covariance_all_seed10001_20260825"
+  ],
+  "dependency_lock_hash": "bcf7fbbb30e8a738c92b70af252852eb462356bb6921d6a8421bb6e28af9f8ce",
+  "dirty_worktree": false,
+  "end_utc": "2026-08-25T05:11:24Z",
+  "evaluation_seed": 10001,
+  "git_commit": "10ffc03f95b50775fa0a5940c7ad9453b3384f29",
+  "hostname": "mdd",
+  "packet_counts": {
+    "channel_realizations": 300,
+    "input_vectors_per_distribution": 6000000,
+    "quantized_vectors_total": 12000000
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "python_version": "3.10.5",
+  "run_id": "covariance_all_seed10001_20260825",
+  "run_kind": "covariance_diagnostic",
+  "sha256": {
+    "aggregate": "8959040e360901b60a418fae25e69d9715874831b2b81c1eb37dcf9ac4b30899",
+    "dependencies": "bcf7fbbb30e8a738c92b70af252852eb462356bb6921d6a8421bb6e28af9f8ce",
+    "raw": "616317f6c89735f1d8ef1d68b75543b7373e766ca0b556d3a0d4d33bbbf85d58"
+  },
+  "smoke": false,
+  "start_utc": "2026-08-25T05:10:35Z",
+  "training_seed": null
+}

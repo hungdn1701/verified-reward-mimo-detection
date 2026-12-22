@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: If you use this code or data, please cite the paper.
+title: Verified-reward detector selection for one-bit QPSK MIMO
+version: 1.0.0
+license: MIT
+repository-code: https://github.com/hungdn1701/verified-reward-mimo-detection
+authors:
+  - family-names: Dang
+    given-names: Hung N.
+    orcid: https://orcid.org/0000-0001-6360-2824
+    affiliation: Posts and Telecommunications Institute of Technology
+  - family-names: Do
+    given-names: Quan D.
+    affiliation: Posts and Telecommunications Institute of Technology
+  - family-names: Phuong
+    given-names: Thang D.
+    affiliation: Posts and Telecommunications Institute of Technology
+preferred-citation:
+  type: article
+  title: Verified-reward training for syndrome-guided detector selection in one-bit QPSK MIMO under imperfect CSI
+  journal: Journal on Wireless Communications and Networking
+  year: 2026
+  doi: 10.1186/s13638-026-02705-7
+  authors:
+    - family-names: Dang
+      given-names: Hung N.
+      orcid: https://orcid.org/0000-0001-6360-2824
+      affiliation: Posts and Telecommunications Institute of Technology
+    - family-names: Do
+      given-names: Quan D.
+      affiliation: Posts and Telecommunications Institute of Technology
+    - family-names: Phuong
+      given-names: Thang D.
+      affiliation: Posts and Telecommunications Institute of Technology

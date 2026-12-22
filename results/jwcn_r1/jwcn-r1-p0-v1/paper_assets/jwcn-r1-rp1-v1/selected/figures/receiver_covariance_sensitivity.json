@@ -1,0 +1,4898 @@
+{
+  "asset_id": "receiver_covariance_sensitivity",
+  "endpoints": [
+    "tps",
+    "coded_ber"
+  ],
+  "paired_contrasts": [
+    {
+      "contrast_id": "dqn_v8_rayleigh_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00014075231481481472,
+            "observed_difference": 4.722222222222251e-05,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0002319560185185188
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 4.722222222222232e-05,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.025783966395870127,
+            "sample_std": 1.3393959390267993e-05,
+            "t_statistic": 6.10658026891036,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 3.7500000000000085e-05,
+              "training_seed": 0
+            },
+            {
+              "difference": 6.25000000000001e-05,
+              "training_seed": 1
+            },
+            {
+              "difference": 4.166666666666679e-05,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002577777777777789,
+            "observed_difference": -0.00042222222222222975,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0017555555555555412
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.00042222222222222704,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.018844218960787248,
+            "sample_std": 0.00010183501544346295,
+            "t_statistic": -7.181324987175411,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.00033333333333333733,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.00040000000000000625,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.0005333333333333375,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_rayleigh_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0003907407407407406,
+            "observed_difference": 0.0007712962962962965,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0011606597222222222
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0007712962962962964,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0006201990740706113,
+            "sample_std": 3.328507308892371e-05,
+            "t_statistic": 40.135840149903125,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0007513888888888886,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0008097222222222225,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.000752777777777778,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.011000000000000005,
+            "observed_difference": -0.006488888888888894,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0021772222222222275
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.006488888888888891,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0001524327692404966,
+            "sample_std": 0.00013877773329774198,
+            "t_statistic": -80.9862286488836,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.006333333333333336,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.006600000000000002,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.006533333333333336,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_rayleigh_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00035879629629629656,
+            "observed_difference": 0.0009282407407407408,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0015028125000000007
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0009282407407407416,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.019787934174328243,
+            "sample_std": 0.00022958435560257217,
+            "t_statistic": 7.002916729228225,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0006736111111111129,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0011194444444444457,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.000991666666666666,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.004177777777777777,
+            "observed_difference": -0.0025333333333333323,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0009333333333333323
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0025333333333333336,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.002987482258946621,
+            "sample_std": 0.00024037008503093293,
+            "t_statistic": -18.254609533779913,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.002466666666666666,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.002800000000000001,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.002333333333333334,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_rayleigh_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0028092939814814816,
+            "observed_difference": -0.0015240740740740729,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00022869212962962877
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0015240740740740729,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0088545658868585,
+            "sample_std": 0.0002500630064636635,
+            "t_statistic": -10.556434428770137,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0013680555555555538,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.001812499999999999,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.0013916666666666656,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0014222222222222223,
+            "observed_difference": 0.0024,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.006311111111111111
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0024000000000000002,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.09717424736406546,
+            "sample_std": 0.0013999999999999996,
+            "t_statistic": 2.9692299558323625,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0008000000000000007,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0034000000000000002,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.003,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_los_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0008879629629629675,
+            "observed_difference": 0.0014370370370370433,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.001990740740740746
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0014370370370370398,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0008139661834111777,
+            "sample_std": 7.105538904796079e-05,
+            "t_statistic": 35.029308738656795,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0013555555555555593,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0014694444444444468,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.001486111111111113,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0006444444444444443,
+            "observed_difference": -0.00017777777777777779,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.00026666666666666673
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.00017777777777777779,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.015268072165338117,
+            "sample_std": 3.849001794597502e-05,
+            "t_statistic": -8.000000000000005,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.00013333333333333337,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.00019999999999999998,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.00019999999999999998,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_los_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.001043981481481487,
+            "observed_difference": 0.001838888888888892,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0026370717592592656
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.00183888888888889,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.007747690490978248,
+            "sample_std": 0.00028199233309777284,
+            "t_statistic": 11.29480702556942,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0017402777777777807,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.002156944444444444,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.0016194444444444455,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.001622222222222222,
+            "observed_difference": -0.0008666666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00013333333333333326
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0008666666666666666,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.05103590179591927,
+            "sample_std": 0.00035276684147527874,
+            "t_statistic": -4.255248859601851,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0012666666666666666,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0007333333333333333,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.0006,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_los_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0008824074074074085,
+            "observed_difference": -0.0005004629629629628,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00010738425925925802
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0005004629629629611,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.019012235604553545,
+            "sample_std": 0.0001212582991093006,
+            "t_statistic": -7.148601667065803,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0005583333333333318,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0005819444444444421,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.00036111111111110947,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0,
+            "observed_difference": 0.0,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0
+          },
+          "primary_test": {
+            "degenerate_conservative": true,
+            "df": 2,
+            "mean_difference": 0.0,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 1.0,
+            "sample_std": 0.0,
+            "t_statistic": null,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.0,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_los_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002398622685185188,
+            "observed_difference": -0.001438888888888888,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00047638888888888893
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0014388888888888882,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.023403472022725354,
+            "sample_std": 0.00038811182285140004,
+            "t_statistic": -6.4214190737397505,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0016874999999999995,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0016374999999999988,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.000991666666666667,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0005333333333333334,
+            "observed_difference": -0.00019999999999999998,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.00013333333333333334
+          },
+          "primary_test": {
+            "degenerate_conservative": true,
+            "df": 2,
+            "mean_difference": -0.00019999999999999998,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 1.0,
+            "sample_std": 0.0,
+            "t_statistic": null,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.00019999999999999998,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.00019999999999999998,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.00019999999999999998,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_nlos_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00022083333333333362,
+            "observed_difference": 0.0005194444444444443,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0008199305555555555
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0005194444444444444,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0009922584884910824,
+            "sample_std": 2.8361913689808364e-05,
+            "t_statistic": 31.722265970031085,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0005416666666666666,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.00048750000000000025,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.0005291666666666666,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00602222222222222,
+            "observed_difference": -0.0032444444444444517,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0004666666666666752
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.003244444444444442,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.00032823014505742543,
+            "sample_std": 0.00010183501544346258,
+            "t_statistic": -55.182813059347424,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0033333333333333305,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0031333333333333317,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.003266666666666665,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_nlos_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0013476851851851848,
+            "observed_difference": 0.0017962962962962958,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0022564814814814813
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0017962962962962958,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0007111256280784011,
+            "sample_std": 8.301249967854603e-05,
+            "t_statistic": 37.479614066326796,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0018194444444444443,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0017041666666666665,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.001865277777777777,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.018111111111111113,
+            "observed_difference": -0.013955555555555558,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00986666666666669
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.013955555555555553,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0003826558227128248,
+            "sample_std": 0.00047297325897317164,
+            "t_statistic": -51.10591521082889,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.014466666666666662,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.013533333333333331,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.01386666666666666,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_nlos_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0010671296296296238,
+            "observed_difference": 0.0016912037037037008,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.002324999999999995
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.0016912037037037028,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.0068085155750302355,
+            "sample_std": 0.00024294574238882308,
+            "t_statistic": 12.057221962241051,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.0015319444444444436,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.0019708333333333336,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.0015708333333333314,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0029111111111111087,
+            "observed_difference": -0.0012888888888888876,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.00031111111111111237
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0012888888888888882,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.038923356795554725,
+            "sample_std": 0.0004537906190369363,
+            "t_statistic": -4.919495792143829,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0011333333333333328,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0017999999999999993,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.0009333333333333327,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "dqn_v8_umi_nlos_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0024060648148148127,
+            "observed_difference": -0.0013064814814814816,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0001874768518518533
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": -0.0013064814814814807,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.025756099944006065,
+            "sample_std": 0.0003703579280317452,
+            "t_statistic": -6.110014485446139,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": -0.0008861111111111098,
+              "training_seed": 0
+            },
+            {
+              "difference": -0.0014486111111111108,
+              "training_seed": 1
+            },
+            {
+              "difference": -0.0015847222222222213,
+              "training_seed": 2
+            }
+          ]
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00013333333333333326,
+            "observed_difference": 0.002911111111111111,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0058
+          },
+          "primary_test": {
+            "degenerate_conservative": false,
+            "df": 2,
+            "mean_difference": 0.002911111111111112,
+            "n": 3,
+            "null_value": 0.0,
+            "p_value": 0.01139817867012857,
+            "sample_std": 0.0005429685210164715,
+            "t_statistic": 9.286343785609208,
+            "two_sided": true
+          },
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "kind": "dqn",
+            "variant": "v8"
+          },
+          "training_seed_differences": [
+            {
+              "difference": 0.002533333333333334,
+              "training_seed": 0
+            },
+            {
+              "difference": 0.002666666666666668,
+              "training_seed": 1
+            },
+            {
+              "difference": 0.0035333333333333336,
+              "training_seed": 2
+            }
+          ]
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "dqn_v8",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_rayleigh_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00014166666666666657,
+            "observed_difference": 4.305555555555573e-05,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.00022500000000000005
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002800000000000009,
+            "observed_difference": -0.0006666666666666717,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0015333333333333251
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_rayleigh_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00039166666666666663,
+            "observed_difference": 0.0007791666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.001176388888888889
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.011533333333333333,
+            "observed_difference": -0.0069333333333333365,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0025983333333333557
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_rayleigh_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00045833333333333365,
+            "observed_difference": 0.0011319444444444445,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0018097222222222221
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.004266666666666666,
+            "observed_difference": -0.002466666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0007333333333333337
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_rayleigh_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0029278125,
+            "observed_difference": -0.0016930555555555544,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00048611111111111115
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0009333333333333329,
+            "observed_difference": 0.003200000000000001,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0074
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_los_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.001540208333333334,
+            "observed_difference": 0.0021875,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0028472222222222228
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0011333333333333334,
+            "observed_difference": -0.0005333333333333334,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 6.666666666666668e-05
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_los_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0010527430555555503,
+            "observed_difference": 0.001833333333333332,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0026125347222222205
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002133333333333333,
+            "observed_difference": -0.0011333333333333332,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00019999999999999985
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_los_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0005236111111111094,
+            "observed_difference": 0.00013611111111111278,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0007750000000000005
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00019999999999999998,
+            "observed_difference": -6.666666666666667e-05,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_los_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0006055902777777765,
+            "observed_difference": 0.00026805555555555713,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0011375694444444432
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0,
+            "observed_difference": 0.0,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_nlos_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0002652777777777778,
+            "observed_difference": 0.0005625000000000001,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0008680555555555556
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.006066666666666668,
+            "observed_difference": -0.0033333333333333322,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.000599999999999998
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_nlos_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0013944444444444442,
+            "observed_difference": 0.001836111111111111,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0022902777777777774
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.018266666666666667,
+            "observed_difference": -0.014133333333333335,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.010066666666666665
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_nlos_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0010708333333333338,
+            "observed_difference": 0.0017319444444444444,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0024069444444444446
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.003066666666666666,
+            "observed_difference": -0.0012666666666666664,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0005333333333333339
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a0_umi_nlos_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002872222222222222,
+            "observed_difference": -0.001715277777777777,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0005541666666666669
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0008666666666666662,
+            "observed_difference": 0.003866666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.006933333333333334
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 0,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a0",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_rayleigh_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00020555555555555542,
+            "observed_difference": -1.3888888888887763e-06,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0001972222222222223
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.002200000000000004,
+            "observed_difference": -5.181040781584064e-18,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0021999999999999954
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_rayleigh_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0003861111111111113,
+            "observed_difference": 0.0007652777777777779,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0011527777777777777
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.010000000000000004,
+            "observed_difference": -0.005533333333333333,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0012000000000000025
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_rayleigh_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0013069791666666677,
+            "observed_difference": -0.00042638888888888864,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0004458333333333332
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.005666666666666666,
+            "observed_difference": -0.003266666666666666,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0008
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_rayleigh_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0037500347222222236,
+            "observed_difference": -0.0023000000000000004,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.0008361111111111114
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0005999999999999979,
+            "observed_difference": 0.004266666666666668,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.009133333333333334
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "rayleigh",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_los_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00036111111111111424,
+            "observed_difference": 0.0012291666666666692,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0021305555555555557
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0014,
+            "observed_difference": -0.0004666666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0004666666666666667
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_los_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.00046666666666667,
+            "observed_difference": 0.0014069444444444472,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.002377812500000004
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0019333333333333331,
+            "observed_difference": -0.0008666666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0002000000000000001
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_los_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0008347569444444457,
+            "observed_difference": -9.166666666666842e-05,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0006402777777777731
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0003333333333333334,
+            "observed_difference": -0.00013333333333333334,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_los_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0007694791666666623,
+            "observed_difference": 0.0002541666666666683,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0012764583333333339
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.00019999999999999998,
+            "observed_difference": 0.0,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.00019999999999999998
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_los",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_nlos_s0.1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -2.6388888888889197e-05,
+            "observed_difference": 0.00033194444444444417,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0006888888888888885
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0058,
+            "observed_difference": -0.002999999999999997,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.00013333333333332938
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_nlos_s0.1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0012555555555555553,
+            "observed_difference": 0.0017027777777777774,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0021666666666666666
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.017866666666666666,
+            "observed_difference": -0.013600000000000001,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": -0.009399999999999999
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 0.1,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_nlos_s1_snr5_k8_colored_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "colored_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -5.8402777777777826e-05,
+            "observed_difference": 0.0008222222222222223,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0017097569444444437
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "colored",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0033333333333333335,
+            "observed_difference": -0.0012000000000000003,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0009333333333333329
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "colored",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    },
+    {
+      "contrast_id": "fixed_v8_a4_umi_nlos_s1_snr5_k8_scalar_minus_diagonal",
+      "descriptive_only": true,
+      "descriptor": "scalar_minus_diagonal",
+      "endpoints": {
+        "coded_ber": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "coded_ber",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": -0.0027014930555555555,
+            "observed_difference": -0.001344444444444445,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 4.1701388888887516e-05
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        },
+        "tps": {
+          "cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "endpoint": "tps",
+          "left_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "scalar",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "left_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "orientation": "left_minus_right",
+          "packet_iid_used": false,
+          "paired_episode_clusters": 150,
+          "paired_interval": {
+            "clusters": 150,
+            "confidence": 0.95,
+            "lower": 0.0008650000000000134,
+            "observed_difference": 0.004066666666666667,
+            "replicates": 10000,
+            "rng_seed": 2082786093,
+            "strata": 3,
+            "upper": 0.0073999999999999995
+          },
+          "primary_test": null,
+          "right_cell": {
+            "channel_model": "umi_nlos",
+            "covariance_mode": "diagonal",
+            "n_tx": 8,
+            "sigma2_e": 1.0,
+            "snr_db": 5.0
+          },
+          "right_policy": {
+            "action": 4,
+            "kind": "fixed",
+            "variant": "v8"
+          },
+          "training_seed_differences": []
+        }
+      },
+      "left_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "scalar",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "multiplicity_adjusted": false,
+      "policy_id": "fixed_v8_a4",
+      "right_cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      }
+    }
+  ],
+  "selected_count": 36,
+  "selector": {
+    "channel_models": [
+      "rayleigh",
+      "umi_nlos",
+      "umi_los"
+    ],
+    "descriptors": [
+      "colored_minus_diagonal",
+      "scalar_minus_diagonal"
+    ],
+    "n_tx": [
+      8
+    ],
+    "policy_ids": [
+      "dqn_v8",
+      "fixed_v8_a0",
+      "fixed_v8_a4"
+    ],
+    "sigma2_e": [
+      0.1,
+      1.0
+    ],
+    "snr_db": [
+      5.0
+    ]
+  },
+  "source": null,
+  "source_output_id": "R2.1_receiver_covariance_sensitivity"
+}

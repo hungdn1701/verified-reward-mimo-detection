@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "run_kind": "evaluation_launch_receipt",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "plan_id": "jwcn-r1-e1-v1",
+  "plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+  "evaluation_source_commit": "c3259c75477609601560018b46beb22abbe956c0",
+  "source_clean": true,
+  "source_bundle": {
+    "filename": "jwcn-r1-evaluation-c3259c7.bundle",
+    "bytes": 34839498,
+    "sha256": "277e45cb568cc206bac424a8374cba6de24dbd84063d38dfdb6d37c380851450",
+    "ref": "refs/heads/feature/jwcn-r1-revision",
+    "complete_history": true,
+    "local_staging_path": "C:\\tmp\\jwcn-r1-evaluation-c3259c7.bundle",
+    "execution_host_path": "/root/jwcn-r1-evaluation-c3259c7.bundle"
+  },
+  "execution_host": {
+    "hostname": "0e984ead-537a-4c07-9529-ed40cd1a9594",
+    "operating_system": "Linux 5.4.0-146-generic x86_64 GNU/Linux",
+    "architecture": "x86_64",
+    "logical_cpus": 12,
+    "threads_per_core": 1,
+    "cores_per_socket": 1,
+    "sockets": 12,
+    "cpu_model": "Intel(R) Xeon(R) Gold 5318Y CPU @ 2.10GHz",
+    "python": "Python 3.11.9",
+    "python_executable": "/root/dqn-quandd-eval/.venv/bin/python"
+  },
+  "recorded_paths": {
+    "source_repo_root": "/root/dqn-mimo-jwcn-r1-c3259c7",
+    "staging_repo_root": "/root/jwcn-r1-evaluation-staging-c3259c7",
+    "supervisor_log": "/root/jwcn-r1-evaluation-supervisor-c3259c7.log",
+    "supervisor_pid_file": "/root/jwcn-r1-evaluation-supervisor-c3259c7.pid"
+  },
+  "benchmark": {
+    "run_id": "e1_dqn_v8_t0_rayleigh_s0p1_snr5_k8_diagonal_e10001",
+    "packets": 5000,
+    "start_utc": "2026-08-25T09:03:26Z",
+    "end_utc": "2026-08-25T09:03:59Z",
+    "wrapper_elapsed_seconds": 38.69,
+    "wrapper_max_rss_kib": 434780,
+    "manifest_sha256": "21f83761992e252179d979936d4c48f95feebe30c28c8a6959131665a54c361c",
+    "dependency_snapshot_sha256": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+    "validated_complete": true
+  },
+  "matrix_launch": {
+    "launch_utc": "2026-08-25T09:17:49Z",
+    "supervisor_pid_at_launch": 1748504,
+    "max_workers": 10,
+    "full_run_count": 1392,
+    "full_packet_count": 6960000,
+    "validated_complete_before_launch": 1,
+    "pending_before_launch": 1391,
+    "command": [
+      "/root/dqn-quandd-eval/.venv/bin/python",
+      "scripts/launch_jwcn_r1_evaluation.py",
+      "--evidence-repo-root",
+      "/root/jwcn-r1-evaluation-staging-c3259c7",
+      "--max-workers",
+      "10"
+    ]
+  },
+  "interpretation_boundaries": [
+    "This receipt attests launch facts, not matrix completion.",
+    "Completion requires validation of all 1392 immutable run output sets.",
+    "The benchmark run is part of the frozen matrix and was resumed rather than repeated."
+  ]
+}

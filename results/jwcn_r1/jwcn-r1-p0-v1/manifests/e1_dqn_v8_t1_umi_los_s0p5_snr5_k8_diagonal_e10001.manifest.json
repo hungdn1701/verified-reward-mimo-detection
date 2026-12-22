@@ -1,0 +1,153 @@
+{
+  "artifact_paths": {
+    "aggregate": "results/jwcn_r1/jwcn-r1-p0-v1/aggregate/e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001.json",
+    "dependencies": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001.dependencies.txt",
+    "raw": "results/jwcn_r1/jwcn-r1-p0-v1/raw/e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001.evaluation.json"
+  },
+  "cell": {
+    "cell": {
+      "channel_model": "umi_los",
+      "covariance_mode": "diagonal",
+      "crc_width": 16,
+      "history_mode": "verified",
+      "n_rx": 16,
+      "n_tx": 8,
+      "reward_mode": "verified",
+      "sigma2_e": 0.5,
+      "snr_db": 5.0,
+      "variant_id": "v8"
+    },
+    "complexity_accounting": {
+      "condition_number_update": "one rectangular SVD per episode reset",
+      "controller_layer_widths": [
+        10,
+        64,
+        64,
+        5
+      ],
+      "controller_work_per_packet": {
+        "controller_bias_additions": 133,
+        "controller_dense_multiply_accumulates": 5056,
+        "controller_inference_calls": 1,
+        "controller_relu_evaluations": 128
+      },
+      "covariance_eigendecomposition_order": "2*n_rx per receiver-model build",
+      "dense_linear_solve_orders": {
+        "matched_ratio_combining": "none",
+        "mmse_and_mmse_pic": "2*n_rx",
+        "zero_forcing": "2*n_tx"
+      },
+      "observation_assembly_update": "once at reset and after each packet; verified history rebuilds once more",
+      "pilot_residual_update": "one known-pilot evaluation per episode reset",
+      "receiver_model_update": "once per executed detector call"
+    },
+    "deterministic_policy": true,
+    "endpoint_definitions": {
+      "data_payload_success": "all user-data bits before the CRC field are correct",
+      "false_accept": "verified_pass and not TPS",
+      "false_accept_data": "verified_pass and not data_payload_success",
+      "false_accept_information": "verified_pass and not information_block_success",
+      "information_block_success": "all 24 systematic information-field bits are correct",
+      "tps": "all 48 decoded coded bits equal the transmitted coded block"
+    },
+    "episode_seed_rule": "evaluation_seed*10000 + episode_index",
+    "episodes": 50,
+    "evaluation_plan": {
+      "plan_id": "jwcn-r1-e1-v1",
+      "plan_run_id": "e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001",
+      "plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+      "requested_by_groups": [
+        "sigma_sensitivity_increment"
+      ]
+    },
+    "evaluation_seed": 10001,
+    "evidence_storage": {
+      "external_staging": true,
+      "logical_artifact_root": "results/jwcn_r1/jwcn-r1-p0-v1",
+      "source_repo_root": "/root/dqn-mimo-jwcn-r1-c3259c7",
+      "staging_repo_root": "/root/jwcn-r1-evaluation-staging-c3259c7"
+    },
+    "matched_packets_across_policies": true,
+    "packets_per_episode": 100,
+    "policy": {
+      "fixed_action": null,
+      "kind": "dqn",
+      "policy_id": "dqn_v8_seed1",
+      "training_model": {
+        "git_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+        "manifest_path": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8_seed1_200k_3e38f42.manifest.json",
+        "manifest_sha256": "d10ee0dfeb2f1980d4dbf917b2cfd83f60d11b3e432525d7315468ae85a3caaa",
+        "model_path": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed1_200k_3e38f42.model.zip",
+        "model_sha256": "00fd48adcdec81c772c3a5f6ffdcaae41ed2365103c1722216cd620e46cfe1dc",
+        "run_id": "train_v8_seed1_200k_3e38f42",
+        "smoke": false,
+        "training_seed": 1,
+        "variant_id": "v8"
+      },
+      "training_seed": 1,
+      "variant_id": "v8"
+    }
+  },
+  "command": [
+    "/root/dqn-quandd-eval/.venv/bin/python",
+    "/root/dqn-mimo-jwcn-r1-c3259c7/scripts/run_jwcn_r1_evaluation.py",
+    "--policy-kind",
+    "dqn",
+    "--variant",
+    "v8",
+    "--model",
+    "/root/dqn-mimo-jwcn-r1-c3259c7/results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed1_200k_3e38f42.model.zip",
+    "--training-seed",
+    "1",
+    "--evaluation-seed",
+    "10001",
+    "--channel",
+    "umi_los",
+    "--sigma2-e",
+    "0.5",
+    "--snr-db",
+    "5.0",
+    "--n-tx",
+    "8",
+    "--covariance-mode",
+    "diagonal",
+    "--episodes",
+    "50",
+    "--packets-per-episode",
+    "100",
+    "--plan-run-id",
+    "e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001",
+    "--evidence-repo-root",
+    "/root/jwcn-r1-evaluation-staging-c3259c7"
+  ],
+  "dependency_lock_hash": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+  "dirty_worktree": false,
+  "end_utc": "2026-08-25T10:35:22Z",
+  "evaluation_seed": 10001,
+  "git_commit": "c3259c75477609601560018b46beb22abbe956c0",
+  "hostname": "0e984ead-537a-4c07-9529-ed40cd1a9594",
+  "input_paths": {
+    "model": "results/jwcn_r1/jwcn-r1-p0-v1/raw/train_v8_seed1_200k_3e38f42.model.zip",
+    "model_manifest": "results/jwcn_r1/jwcn-r1-p0-v1/manifests/train_v8_seed1_200k_3e38f42.manifest.json"
+  },
+  "packet_counts": {
+    "attempted": 5000,
+    "completed": 5000,
+    "completed_episodes": 50
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "python_version": "3.11.9",
+  "run_id": "e1_dqn_v8_t1_umi_los_s0p5_snr5_k8_diagonal_e10001",
+  "run_kind": "policy_evaluation",
+  "sha256": {
+    "aggregate": "090edb1ae45b1583015306827d0701baca10cc0b09e045e99affec2b00934d5d",
+    "dependencies": "7918292ca18154214f37044e1161cf6554849c84bddfd1bdee0653b036b34ce5",
+    "input_model": "00fd48adcdec81c772c3a5f6ffdcaae41ed2365103c1722216cd620e46cfe1dc",
+    "input_model_manifest": "d10ee0dfeb2f1980d4dbf917b2cfd83f60d11b3e432525d7315468ae85a3caaa",
+    "raw": "296e4a215748ce700901d53099e04ef4584ba1fdf38453704363060350b4ab58"
+  },
+  "smoke": false,
+  "start_utc": "2026-08-25T10:33:29Z",
+  "training_seed": 1
+}

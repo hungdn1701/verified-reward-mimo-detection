@@ -1,0 +1,1053 @@
+{
+  "asset_id": "primary_v8_minus_mmse_tps",
+  "endpoints": [],
+  "rows": [
+    {
+      "cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": 0.0018222222222222281,
+          "observed_difference": 0.0023111111111111158,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": 0.002822222222222224
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": 0.0023111111111111106,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.15672595728843228,
+          "sample_std": 0.0018041105328706487,
+          "t_statistic": 2.2188007849009153,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": 0.0017333333333333326,
+            "training_seed": 0
+          },
+          {
+            "difference": 0.004333333333333333,
+            "training_seed": 1
+          },
+          {
+            "difference": 0.000866666666666666,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "rayleigh_s0p1",
+      "left": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.7824294521002972,
+          "mean": 0.7869111111111114,
+          "n": 3,
+          "sample_std": 0.0018041105328705565,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.7913927701219257
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.7869111111111114,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.7863333333333338,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.7889333333333336,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.7854666666666671,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.4701778718652968,
+        "raw_p": 0.15672595728843228,
+        "reject": false
+      },
+      "right": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.7575879292575729,
+          "mean": 0.7846000000000002,
+          "n": 3,
+          "sample_std": 0.010873821775254642,
+          "upper": 0.8116120707424275
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.7846000000000002,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.7874000000000003,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.7938000000000001,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.7726,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    },
+    {
+      "cell": {
+        "channel_model": "rayleigh",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": -0.006466666666666662,
+          "observed_difference": -0.003977777777777774,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": -0.0017555555555555506
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": -0.003977777777777779,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.25849874590523453,
+          "sample_std": 0.004408241439915992,
+          "t_statistic": -1.5629164840982108,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": -0.00906666666666667,
+            "training_seed": 0
+          },
+          {
+            "difference": -0.0015333333333333332,
+            "training_seed": 1
+          },
+          {
+            "difference": -0.0013333333333333326,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "rayleigh_s1",
+      "left": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.10467154341896198,
+          "mean": 0.11562222222222222,
+          "n": 3,
+          "sample_std": 0.004408241439916013,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.12657290102548246
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.11562222222222222,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.1105333333333333,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.11806666666666667,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.11826666666666669,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.5169974918104691,
+        "raw_p": 0.25849874590523453,
+        "reject": false
+      },
+      "right": {
+        "cell": {
+          "channel_model": "rayleigh",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.09668660676087941,
+          "mean": 0.11959999999999998,
+          "n": 3,
+          "sample_std": 0.009223882046080163,
+          "upper": 0.14251339323912057
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.11959999999999998,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.1258,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.12399999999999997,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.10899999999999999,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    },
+    {
+      "cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": 0.0030000000000000044,
+          "observed_difference": 0.0036000000000000086,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": 0.004244444444444458
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": 0.0036000000000000003,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.09571965692763293,
+          "sample_std": 0.0020816659994661335,
+          "t_statistic": 2.9953810596162365,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": 0.004266666666666666,
+            "training_seed": 0
+          },
+          {
+            "difference": 0.005266666666666668,
+            "training_seed": 1
+          },
+          {
+            "difference": 0.0012666666666666666,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "umi_nlos_s0p1",
+      "left": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.6654288549875212,
+          "mean": 0.6705999999999998,
+          "n": 3,
+          "sample_std": 0.0020816659994662592,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.6757711450124783
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.6705999999999998,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.6712666666666665,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.6722666666666665,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.6682666666666662,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.3828786277105317,
+        "raw_p": 0.09571965692763293,
+        "reject": false
+      },
+      "right": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.6506046911026508,
+          "mean": 0.6670000000000001,
+          "n": 3,
+          "sample_std": 0.006600000000000106,
+          "upper": 0.6833953088973495
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.6670000000000001,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.667,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.6736000000000001,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.6603999999999999,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    },
+    {
+      "cell": {
+        "channel_model": "umi_nlos",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": -0.003999999999999998,
+          "observed_difference": -0.0024444444444444427,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": -0.0009333333333333323
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": -0.0024444444444444453,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.296344875373157,
+          "sample_std": 0.003023120781454037,
+          "t_statistic": -1.400507052192889,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": -0.005933333333333336,
+            "training_seed": 0
+          },
+          {
+            "difference": -0.0006000000000000001,
+            "training_seed": 1
+          },
+          {
+            "difference": -0.0008,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "umi_nlos_s1",
+      "left": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.060379040548595796,
+          "mean": 0.06788888888888889,
+          "n": 3,
+          "sample_std": 0.0030231207814540592,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.07539873722918197
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.06788888888888889,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.06439999999999997,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.06973333333333334,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.06953333333333335,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.5169974918104691,
+        "raw_p": 0.296344875373157,
+        "reject": false
+      },
+      "right": {
+        "cell": {
+          "channel_model": "umi_nlos",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.04215250899515656,
+          "mean": 0.07033333333333332,
+          "n": 3,
+          "sample_std": 0.01134430841141641,
+          "upper": 0.09851415767151007
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.07033333333333332,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.07859999999999999,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.07499999999999997,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.0574,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    },
+    {
+      "cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 0.1,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": -0.001955555555555555,
+          "observed_difference": -0.0011111111111111111,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": -0.000311111111111111
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": -0.0011111111111111111,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.0015961702114103402,
+          "sample_std": 7.698003589195026e-05,
+          "t_statistic": -24.99999999999995,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": -0.0010666666666666667,
+            "training_seed": 0
+          },
+          {
+            "difference": -0.0012000000000000003,
+            "training_seed": 1
+          },
+          {
+            "difference": -0.0010666666666666667,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "umi_los_s0p1",
+      "left": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.008764326545346843,
+          "mean": 0.008955555555555562,
+          "n": 3,
+          "sample_std": 7.698003589195064e-05,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.00914678456576428
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.008955555555555562,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.009000000000000006,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.008866666666666672,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.009000000000000006,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.009577021268462042,
+        "raw_p": 0.0015961702114103402,
+        "reject": true
+      },
+      "right": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 0.1,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.004308323283566222,
+          "mean": 0.01006666666666667,
+          "n": 3,
+          "sample_std": 0.0023180451534284964,
+          "upper": 0.015825010049767118
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.01006666666666667,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.011600000000000006,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.007400000000000002,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.011200000000000003,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    },
+    {
+      "cell": {
+        "channel_model": "umi_los",
+        "covariance_mode": "diagonal",
+        "n_tx": 8,
+        "sigma2_e": 1.0,
+        "snr_db": 5.0
+      },
+      "contrast": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "left_cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "left_policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "orientation": "left_minus_right",
+        "packet_iid_used": false,
+        "paired_episode_clusters": 150,
+        "paired_interval": {
+          "clusters": 150,
+          "confidence": 0.95,
+          "lower": 0.00013333333333333334,
+          "observed_difference": 0.0005777777777777778,
+          "replicates": 10000,
+          "rng_seed": 2082786093,
+          "strata": 3,
+          "upper": 0.0010222222222222221
+        },
+        "primary_test": {
+          "degenerate_conservative": false,
+          "df": 2,
+          "mean_difference": 0.0005777777777777778,
+          "n": 3,
+          "null_value": 0.0,
+          "p_value": 0.022860163596322494,
+          "sample_std": 0.0001539600717839002,
+          "t_statistic": 6.499999999999999,
+          "two_sided": true
+        },
+        "right_cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "right_policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "training_seed_differences": [
+          {
+            "difference": 0.0006666666666666666,
+            "training_seed": 0
+          },
+          {
+            "difference": 0.0006666666666666666,
+            "training_seed": 1
+          },
+          {
+            "difference": 0.0004,
+            "training_seed": 2
+          }
+        ]
+      },
+      "hypothesis_id": "umi_los_s1",
+      "left": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 450,
+        "interval": {
+          "confidence": 0.95,
+          "lower": 0.000728653090693676,
+          "mean": 0.0011111111111111111,
+          "n": 3,
+          "sample_std": 0.00015396007178390033,
+          "training_seeds": [
+            0,
+            1,
+            2
+          ],
+          "upper": 0.0014935691315285462
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.0011111111111111111,
+        "policy": {
+          "kind": "dqn",
+          "variant": "v8"
+        },
+        "replicate_axis": "training_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.0012000000000000001,
+            "training_seed": 0
+          },
+          {
+            "estimate": 0.0012000000000000001,
+            "training_seed": 1
+          },
+          {
+            "estimate": 0.0009333333333333332,
+            "training_seed": 2
+          }
+        ],
+        "run_count": 9
+      },
+      "multiplicity": {
+        "adjusted_p": 0.11430081798161247,
+        "raw_p": 0.022860163596322494,
+        "reject": false
+      },
+      "right": {
+        "cell": {
+          "channel_model": "umi_los",
+          "covariance_mode": "diagonal",
+          "n_tx": 8,
+          "sigma2_e": 1.0,
+          "snr_db": 5.0
+        },
+        "endpoint": "tps",
+        "episode_clusters": 150,
+        "interval": {
+          "confidence": 0.95,
+          "lower": -0.0002255832733766139,
+          "mean": 0.0005333333333333333,
+          "n": 3,
+          "sample_std": 0.00030550504633038936,
+          "upper": 0.0012922499400432803
+        },
+        "packet_iid_used": false,
+        "point_estimate": 0.0005333333333333333,
+        "policy": {
+          "action": 0,
+          "kind": "fixed",
+          "variant": "v8"
+        },
+        "replicate_axis": "evaluation_seed",
+        "replicate_estimates": [
+          {
+            "estimate": 0.0006,
+            "evaluation_seed": 10001
+          },
+          {
+            "estimate": 0.0002,
+            "evaluation_seed": 20001
+          },
+          {
+            "estimate": 0.0008,
+            "evaluation_seed": 30001
+          }
+        ],
+        "run_count": 3
+      }
+    }
+  ],
+  "selected_count": 6,
+  "source": "primary_hypothesis_family",
+  "source_output_id": null
+}

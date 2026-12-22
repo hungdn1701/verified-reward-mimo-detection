@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "plan_id": "jwcn-r1-e1-v1",
+  "frozen_utc_date": "2026-08-25",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "source_commit": "bff9f29826f9b894d01528dfdfe6ce52e3ed79fa",
+  "training_source_commit": "3e38f42b9b274b40b21b6f60dd4ef74359e1b426",
+  "execution": {
+    "training_seeds": [0, 1, 2],
+    "evaluation_seeds": [10001, 20001, 30001],
+    "episodes_per_run": 50,
+    "packets_per_episode": 100,
+    "deduplicate_exact_run_specs_across_groups": true
+  },
+  "statistics": {
+    "confidence": 0.95,
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 2082786093,
+    "bootstrap_seed_derivation_input": "jwcn-r1-p0-v1|paired-bootstrap",
+    "bootstrap_seed_derivation_sha256": "7c24cb2dcfbaeb22daca32b0fa71f75837a5d12b4624f56545f1e6375cc4e881",
+    "learned_policy_interval": "student_t_over_three_training_seed_estimates",
+    "paired_interval": "episode_cluster_bootstrap_stratified_by_cell_and_evaluation_seed",
+    "false_accept_interval": "two_sided_clopper_pearson",
+    "primary_contrast_multiplicity": "holm"
+  },
+  "groups": [
+    {
+      "group_id": "core_primary",
+      "review_items": ["R1.5", "R2.S"],
+      "cell_grid": {
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "learned_variants": ["v8", "v8r", "s8c"],
+      "fixed_policies": [{"variant": "v8", "actions": [0, 1, 2, 3, 4]}]
+    },
+    {
+      "group_id": "sigma_sensitivity_increment",
+      "review_items": ["R1.5", "R2.1"],
+      "cell_grid": {
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.0, 0.3, 0.5, 1.5],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "learned_variants": ["v8"],
+      "fixed_policies": [{"variant": "v8", "actions": [0, 4]}]
+    },
+    {
+      "group_id": "receiver_sensitivity_increment",
+      "review_items": ["R2.1"],
+      "cell_grid": {
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["colored", "scalar"]
+      },
+      "learned_variants": ["v8"],
+      "fixed_policies": [{"variant": "v8", "actions": [0, 4]}]
+    },
+    {
+      "group_id": "dynamic_load",
+      "review_items": ["R2.3"],
+      "cell_grid": {
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [4, 6, 8, 12],
+        "covariance_modes": ["diagonal"]
+      },
+      "learned_variants": ["v8", "load_mixed"],
+      "fixed_policies": [{"variant": "v8", "actions": [0, 4]}]
+    },
+    {
+      "group_id": "crc_overhead",
+      "review_items": ["R2.4"],
+      "cell_grid": {
+        "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+        "sigma2_e": [0.1, 1.0],
+        "snr_db": [5.0],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "learned_variants": ["crc6", "crc8", "v8"],
+      "fixed_policies": [
+        {"variant": "crc6", "actions": [0]},
+        {"variant": "crc8", "actions": [0]},
+        {"variant": "v8", "actions": [0]}
+      ]
+    },
+    {
+      "group_id": "ber_snr",
+      "review_items": ["R1.2", "R1.5"],
+      "cell_grid": {
+        "channel_models": ["rayleigh"],
+        "sigma2_e": [0.0],
+        "snr_db": [-5, -3, -1, 1, 3, 5, 7, 9, 11, 13, 15],
+        "n_tx": [8],
+        "covariance_modes": ["diagonal"]
+      },
+      "learned_variants": ["v8"],
+      "fixed_policies": [{"variant": "v8", "actions": [0, 4]}]
+    }
+  ],
+  "interpretation_boundaries": [
+    "Every exact run spec is executed once even if requested by multiple groups.",
+    "K=6 is held out from load_mixed training; no load claim extends beyond K in {4,6,8,12}.",
+    "Colored and scalar receiver arms are evaluation sensitivities; primary training uses the corrected diagonal arm.",
+    "CRC variants change data length but retain the same 24-bit information field and 48-bit coded block.",
+    "SNR values above the training maximum of 10 dB are declared extrapolation cells, not in-distribution performance.",
+    "Legacy near-ML and legacy DQN-T8 numbers are not retained unless separately regenerated under this protocol."
+  ]
+}

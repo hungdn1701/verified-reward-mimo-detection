@@ -1,0 +1,52 @@
+{
+  "analysis_report_sha256": "7bc0c278a2a27e41ebe9a67b271877643a61e9554b399100de8c5ad6264b20a8",
+  "complete": true,
+  "file_count": 8,
+  "files": [
+    {
+      "bytes": 17584,
+      "path": "paper/figures/fig2_jwcn_ber_snr.pdf",
+      "sha256": "f123a4438e7e885b3900fa71f0245d10518a4e6b8709f844c69bb0fa624d464e"
+    },
+    {
+      "bytes": 24132,
+      "path": "paper/figures/fig3_jwcn_covariance_sensitivity.pdf",
+      "sha256": "3b88fda9430f2d8d5ca7a0da0f64885ee72dab50c9708ac52d9b405e85d8531e"
+    },
+    {
+      "bytes": 32944,
+      "path": "paper/figures/fig4_jwcn_dynamic_load.pdf",
+      "sha256": "a050fcc429b744c513cb2ca87a306199fd80aeaccd3ed4605a9d81a35e0e6cda"
+    },
+    {
+      "bytes": 20419,
+      "path": "paper/figures/fig5_jwcn_crc_false_accept.pdf",
+      "sha256": "2e0b5397d9c6a3b33be05bcdf4203f95192896fe173287e6f2b86c2342020a04"
+    },
+    {
+      "bytes": 32757,
+      "path": "paper/figures/fig6_jwcn_work_by_load.pdf",
+      "sha256": "89f94ed4bd6b22050814b6948dec31645d97a7691042432870a1563fd62ca35b"
+    },
+    {
+      "bytes": 1764,
+      "path": "paper/generated/jwcn_crc_rows.tex",
+      "sha256": "1b2241bc75cd9e6e1a02d305d1e567f60af60a06d162e5738214719f347940cf"
+    },
+    {
+      "bytes": 511,
+      "path": "paper/generated/jwcn_primary_reliability_rows.tex",
+      "sha256": "00e34e88bdb821d28e4e2bae9553d7abe6cf4805233e1df6a42dd127c0d8ca70"
+    },
+    {
+      "bytes": 370,
+      "path": "paper/generated/jwcn_primary_work_rows.tex",
+      "sha256": "cd4b12b2cc8766487a292e61e62b92ca112a1a8c88638064b351284928c9cc65"
+    }
+  ],
+  "generator_source_commit": "3aa7a28a9229a2e98ebe171806625a229a5fb7c9",
+  "manual_numeric_transcription_used": false,
+  "rendered_selection_manifest_sha256": "2ac98f2a0690d389e86cb5965a2b745df679bb3ce7c518f700fd5587eafd743d",
+  "run_kind": "jwcn_r1_manuscript_asset_manifest",
+  "schema_version": 1
+}

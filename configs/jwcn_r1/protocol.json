@@ -1,0 +1,200 @@
+{
+  "schema_version": 1,
+  "protocol_id": "jwcn-r1-p0-v1",
+  "frozen_utc_date": "2026-08-25",
+  "manuscript_id": "JWCN-D-26-00332R1",
+  "source_branch": "feature/jwcn-r1-revision",
+  "base_commit": "9abd75132244f701d600bc473586a9abe02887ef",
+  "semantic_sources": {
+    "rivf_commit": "86a1b107d8f982cb6456f9172d6632cf4ddb3539",
+    "rivf_invalidation_blob": "a55325dbf7fd7578d20a826767566b36366fa2fa",
+    "rivf_system_model_blob": "b1abef20876270d3bfcb0eeeb67ec18df58ce4e9",
+    "ieee_commit": "5270aa599a7fece334c5464c448ef1d2f48cb000",
+    "ieee_system_model_blob": "66ddff8da04316f098f55888179a0fb8401ef836",
+    "canonical_commit": "1ab6e218340d3f9b898af48870a2ceb834312a26",
+    "canonical_system_model_blob": "4b066a4116f67d9664ad94193a06c3ad34b8e2c1"
+  },
+  "artifact_root": "results/jwcn_r1/jwcn-r1-p0-v1",
+  "legacy_artifacts": "historical_only",
+  "system": {
+    "n_rx": 16,
+    "primary_n_tx": 8,
+    "modulation": "gray_qpsk",
+    "symbol_average_power": 1.0,
+    "real_component_magnitude": 0.7071067811865476,
+    "exact_quantizer": "(sign(real(z)) + 1j*sign(imag(z))) / sqrt(2)",
+    "zero_sign_convention": 1,
+    "channel_models": ["rayleigh", "umi_nlos", "umi_los"],
+    "csi_model": "H_est = H_true + Delta; Delta_ij iid CN(0, sigma2_e)",
+    "training_sigma2_e": {"distribution": "uniform", "low": 0.0, "high": 1.5},
+    "training_snr_db": {"distribution": "uniform", "low": -5.0, "high": 10.0}
+  },
+  "bussgang": {
+    "scope": "gaussian_receiver_approximation_for_exact_qpsk_sign_samples",
+    "input_covariance": "C_y = H_est H_est^H + sigma_n^2 I",
+    "diagonal_gain": "A = sqrt(2/pi) diag(C_y)^(-1/2)",
+    "scalar_expected_gain": "sqrt(2/pi) / sqrt(K + sigma_n^2)",
+    "scalar_sample_gain": "sqrt(2/pi) / sqrt(mean(real(diag(C_y))))",
+    "quantization_residual_diagonal_complex": 0.3633802276324186,
+    "effective_variance_complex": "diag(A A^H)*sigma_n^2 + 1 - 2/pi",
+    "real_stack_variance_factor": 0.5,
+    "arcsine_covariance": "C_q=(2/pi)*(asin(Re(R)) + 1j*asin(Im(R))); R=D^(-1/2) C_y D^(-1/2)",
+    "colored_residual": "C_eta = C_q - A C_y A^H",
+    "regularization": {
+      "hermitian_symmetrize": true,
+      "correlation_clip": [-1.0, 1.0],
+      "eigenvalue_floor_relative_to_mean_diagonal": 1e-08
+    },
+    "receiver_arms": [
+      "diagonal_gain_diagonal_residual_primary",
+      "diagonal_gain_full_arcsine_residual_sensitivity",
+      "scalar_average_white_residual_ablation"
+    ],
+    "legacy_phi_0_6261_allowed": false,
+    "llr_residual_mui_included": true
+  },
+  "code": {
+    "family": "systematic_sparse_linear_block_code",
+    "n": 48,
+    "k": 24,
+    "rate": 0.5,
+    "construction_seed": 42,
+    "construction": "H=[P|I_24], each P row selects 3 distinct information columns",
+    "parity_check_uint8_c_order_sha256": "c582742b41b230ed0883e7a7d362360c946c2a8c31662c99ea823673e83f24ea",
+    "known_minimum_distance": 2,
+    "decoder": {
+      "algorithm": "min_sum",
+      "max_inner_iterations_per_pass": 30,
+      "zero_syndrome_early_stop": true,
+      "damping": 0.2,
+      "check_message_clip": 10.0,
+      "channel_llr_clip": 30.0
+    }
+  },
+  "crc": {
+    "bit_order": "msb_first",
+    "xor_out": 0,
+    "variants": [
+      {"width": 6, "polynomial_without_top_bit_hex": "0x21", "initial_register_hex": "0x00", "data_bits": 18, "crc_bits": 6},
+      {"width": 8, "polynomial_without_top_bit_hex": "0x9B", "initial_register_hex": "0x00", "data_bits": 16, "crc_bits": 8},
+      {"width": 16, "polynomial_without_top_bit_hex": "0x1021", "initial_register_hex": "0x0000", "data_bits": 8, "crc_bits": 16}
+    ],
+    "primary_width": 16,
+    "standard_sources_verified_on": "2026-08-25",
+    "crc6_crc16_source": "ETSI_TS_138_212_V18.8.0_section_5.1",
+    "crc8_source": "ETSI_TS_136_212_V14.8.0_section_5.1.1",
+    "implementation_authority": "polynomial_divisibility_regression_tests"
+  },
+  "actions": [
+    {"id": 0, "name": "linear_mmse", "outer_pass_cap": 1, "cost": 1},
+    {"id": 1, "name": "zero_forcing", "outer_pass_cap": 1, "cost": 1},
+    {"id": 2, "name": "matched_ratio_combining", "outer_pass_cap": 1, "cost": 1},
+    {"id": 3, "name": "mmse_pic_turbo_2", "outer_pass_cap": 2, "cost": 2},
+    {"id": 4, "name": "mmse_pic_turbo_3", "outer_pass_cap": 3, "cost": 3}
+  ],
+  "reward": {
+    "pass": 1.0,
+    "fail": -0.5,
+    "cost_coefficient": 0.05,
+    "formula": "base(success_event) - 0.05*action_cost",
+    "primary_success_event": "zero_syndrome AND decoded_crc_pass",
+    "control_success_event": "zero_syndrome",
+    "ground_truth_exposed_to_agent": false
+  },
+  "observation": {
+    "dimension": 10,
+    "order": [
+      "log10_pilot_residual_ratio", "log10_condition_number_H_est",
+      "K_over_N", "snr_affine", "feedback_history_1",
+      "feedback_history_2", "feedback_history_3", "feedback_history_4",
+      "feedback_history_5", "previous_action_over_4"
+    ],
+    "log_floor": 1e-12,
+    "log_clip": [-5.0, 5.0],
+    "snr_affine": "clip((snr_db + 5.0)/15.0, 0.0, 1.0)",
+    "history_length": 5,
+    "history_reset": [0, 0, 0, 0, 0],
+    "previous_action_reset": 0,
+    "oracle_features_excluded": [
+      "sigma2_e", "channel_model_label", "H_true",
+      "transmitted_bits", "true_packet_success"
+    ]
+  },
+  "training": {
+    "seeds": [0, 1, 2],
+    "timesteps_per_seed": 200000,
+    "episode_steps": 100,
+    "dqn": {
+      "hidden_layers": [64, 64],
+      "learning_rate": 0.0001,
+      "replay_buffer": 50000,
+      "batch_size": 64,
+      "learning_starts": 1000,
+      "train_frequency": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "gamma": 0.0,
+      "exploration_initial": 1.0,
+      "exploration_final": 0.05,
+      "exploration_fraction": 0.3
+    },
+    "core_variants": [
+      "DQN-V8_verified_reward_verified_history",
+      "DQN-V8r_verified_reward_syndrome_history",
+      "DQN-S8c_syndrome_reward_crc16_payload"
+    ],
+    "crc_variants_retrained": [6, 8, 16],
+    "load_training": {
+      "single_load_n_tx": 8,
+      "mixed_load_n_tx_uniform": [4, 8, 12],
+      "held_out_n_tx": 6,
+      "n_rx": 16,
+      "codeword_bits_fixed": 48
+    },
+    "legacy_checkpoint_warm_start": false
+  },
+  "evaluation": {
+    "stream_seeds": [10001, 20001, 30001],
+    "episodes_per_seed_cell": 50,
+    "packets_per_episode": 100,
+    "primary_snr_db": 5.0,
+    "primary_sigma2_e": [0.1, 1.0],
+    "sensitivity_sigma2_e": [0.0, 0.1, 0.3, 0.5, 1.0, 1.5],
+    "ber_snr_db": [-5, -3, -1, 1, 3, 5, 7, 9, 11, 13, 15],
+    "load_n_tx": [4, 6, 8, 12],
+    "matched_packets_across_policies": true,
+    "primary_endpoint": "true_packet_success_rate",
+    "secondary_endpoints": [
+      "verified_success_rate", "syndrome_clearance_rate",
+      "coded_bit_error_rate", "mean_executed_work",
+      "action_distribution", "false_accept_count"
+    ],
+    "uncertainty": {
+      "learned_policy_interval": "student_t_95_percent_over_three_training_seeds",
+      "paired_difference_interval": "10000_replicate_episode_cluster_bootstrap_stratified_by_cell_and_seed",
+      "zero_false_accept_bound": "two_sided_clopper_pearson_95_percent",
+      "primary_contrast_multiplicity": "holm"
+    }
+  },
+  "covariance_diagnostic": {
+    "channel_realizations_per_cell": 100,
+    "input_samples_per_channel": 20000,
+    "matched_gaussian_and_qpsk_second_moments": true,
+    "metrics": [
+      "off_diagonal_residual_frobenius_fraction",
+      "maximum_absolute_residual_correlation",
+      "qpsk_vs_gaussian_residual_covariance_relative_frobenius_error",
+      "receiver_arm_tps_vsr_scr_ber_work"
+    ]
+  },
+  "evidence": {
+    "required_subdirectories": ["raw", "aggregate", "paper_assets", "manifests"],
+    "required_run_fields": [
+      "protocol_id", "git_commit", "dirty_worktree", "command", "hostname",
+      "python_version", "dependency_lock_hash", "start_utc", "end_utc",
+      "training_seed", "evaluation_seed", "cell", "packet_counts", "sha256"
+    ],
+    "aggregate_without_raw_is_admissible": false,
+    "manual_numeric_transcription_allowed": false
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "config": {
+    "dqn": {
+      "batch_size": 64,
+      "buffer_size": 50000,
+      "exploration_final_eps": 0.05,
+      "exploration_fraction": 0.3,
+      "exploration_initial_eps": 1.0,
+      "gamma": 0.0,
+      "gradient_steps": 1,
+      "learning_rate": 0.0001,
+      "learning_starts": 1000,
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      },
+      "target_update_interval": 500,
+      "train_freq": 4
+    },
+    "episode_steps": 100,
+    "system": {
+      "channel_models": [
+        "rayleigh",
+        "umi_nlos",
+        "umi_los"
+      ],
+      "covariance_mode": "diagonal",
+      "n_code": 48,
+      "n_rx": 16,
+      "sigma2_e_range": [
+        0.0,
+        1.5
+      ],
+      "snr_db_range": [
+        -5.0,
+        10.0
+      ]
+    },
+    "timesteps": 200000,
+    "training_seed": 2,
+    "variant": {
+      "crc_width": 16,
+      "history_mode": "verified",
+      "label": "DQN verified reward and history with mixed user load",
+      "mixed_load": true,
+      "n_tx_values": [
+        4,
+        8,
+        12
+      ],
+      "reward_mode": "verified",
+      "serves_protocol_arms": [
+        "mixed_load"
+      ],
+      "variant_id": "load_mixed"
+    }
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "run_id": "train_load_mixed_seed2_200k_3e38f42",
+  "run_kind": "dqn_training",
+  "schema_version": 1,
+  "smoke": false,
+  "summary": {
+    "action_distribution": [
+      0.486645,
+      0.149075,
+      0.24288,
+      0.064695,
+      0.056705
+    ],
+    "completed_episodes": 2000,
+    "load_counts": {
+      "12": 66200,
+      "4": 68400,
+      "8": 65400
+    },
+    "mean_bp_inner_iterations_per_packet": 14.01596,
+    "mean_bp_passes_per_packet": 1.041565,
+    "mean_detector_calls_per_packet": 3.84105,
+    "mean_episode_reward": -25.898026066422464,
+    "mean_last_100_episode_reward": -21.305001224279405,
+    "scr": 0.69652,
+    "steps": 200000,
+    "tps": 0.19971,
+    "vsr": 0.19995
+  }
+}

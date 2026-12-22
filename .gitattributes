@@ -1,0 +1,2 @@
+# Hashes in the manifests are over exact bytes: never convert line endings.
+* -text

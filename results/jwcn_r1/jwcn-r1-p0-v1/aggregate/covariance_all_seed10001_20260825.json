@@ -1,0 +1,146 @@
+{
+  "config": {
+    "channel_realizations_per_cell": 100,
+    "channels": [
+      "rayleigh",
+      "umi_nlos",
+      "umi_los"
+    ],
+    "evaluation_seed": 10001,
+    "input_samples_per_channel": 20000,
+    "matched_gaussian_and_qpsk_second_moments": true,
+    "matrices_included": true,
+    "n_rx": 16,
+    "n_tx": 8,
+    "noise_variance": 0.31622776601683794,
+    "snr_db": 5.0
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "run_id": "covariance_all_seed10001_20260825",
+  "run_kind": "covariance_diagnostic",
+  "schema_version": 1,
+  "smoke": false,
+  "summary": {
+    "rayleigh": {
+      "channel_realizations": 100,
+      "metrics": {
+        "gaussian_maximum_absolute_residual_correlation": {
+          "mean": 0.1187299048484482,
+          "median": 0.11081479218960884,
+          "q05": 0.06828366993124921,
+          "q95": 0.20147088498917493,
+          "sample_std": 0.04584198246914139
+        },
+        "gaussian_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.08996592452545359,
+          "median": 0.08865947904231153,
+          "q05": 0.06673792388852855,
+          "q95": 0.11698193610481276,
+          "sample_std": 0.017108754439988168
+        },
+        "qpsk_maximum_absolute_residual_correlation": {
+          "mean": 0.10040705842472886,
+          "median": 0.09175457971140145,
+          "q05": 0.05070802708940046,
+          "q95": 0.1787550548880161,
+          "sample_std": 0.0430630883966858
+        },
+        "qpsk_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.07830924203592644,
+          "median": 0.07621849163709297,
+          "q05": 0.06158974016325271,
+          "q95": 0.10092634273156383,
+          "sample_std": 0.013828470659062637
+        },
+        "qpsk_vs_gaussian_residual_covariance_relative_frobenius_error": {
+          "mean": 0.1019297209205218,
+          "median": 0.1005765113321708,
+          "q05": 0.09150712806991522,
+          "q95": 0.11748050176614078,
+          "sample_std": 0.007740691411692303
+        }
+      }
+    },
+    "umi_los": {
+      "channel_realizations": 100,
+      "metrics": {
+        "gaussian_maximum_absolute_residual_correlation": {
+          "mean": 0.17938531064966598,
+          "median": 0.17454891260439792,
+          "q05": 0.1137645121828079,
+          "q95": 0.2664659416421357,
+          "sample_std": 0.04678554486443542
+        },
+        "gaussian_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.2005534344199642,
+          "median": 0.18770609680754602,
+          "q05": 0.12752847653212482,
+          "q95": 0.3516847198154907,
+          "sample_std": 0.06613005704309276
+        },
+        "qpsk_maximum_absolute_residual_correlation": {
+          "mean": 0.16518138648640832,
+          "median": 0.15920076663175775,
+          "q05": 0.09932949792290466,
+          "q95": 0.2532215490827276,
+          "sample_std": 0.04740109040866998
+        },
+        "qpsk_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.17057728141556955,
+          "median": 0.1564729421015689,
+          "q05": 0.10252786401369594,
+          "q95": 0.3192092305621767,
+          "sample_std": 0.06431017722890574
+        },
+        "qpsk_vs_gaussian_residual_covariance_relative_frobenius_error": {
+          "mean": 0.07487284516199011,
+          "median": 0.0717054502336843,
+          "q05": 0.06376128461528173,
+          "q95": 0.09202874406446407,
+          "sample_std": 0.009696377249739013
+        }
+      }
+    },
+    "umi_nlos": {
+      "channel_realizations": 100,
+      "metrics": {
+        "gaussian_maximum_absolute_residual_correlation": {
+          "mean": 0.17654859195726272,
+          "median": 0.17184103095702954,
+          "q05": 0.10748534440017327,
+          "q95": 0.2681462115642785,
+          "sample_std": 0.04845345108326726
+        },
+        "gaussian_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.13766770540149895,
+          "median": 0.13598818118885703,
+          "q05": 0.10059477402993658,
+          "q95": 0.1795112230693194,
+          "sample_std": 0.026723578352446056
+        },
+        "qpsk_maximum_absolute_residual_correlation": {
+          "mean": 0.1499069510233037,
+          "median": 0.14652550496300826,
+          "q05": 0.08687710061104302,
+          "q95": 0.24623986277905882,
+          "sample_std": 0.046402647459374606
+        },
+        "qpsk_off_diagonal_residual_frobenius_fraction": {
+          "mean": 0.11142710829264234,
+          "median": 0.11063498645867173,
+          "q05": 0.08041217092119958,
+          "q95": 0.14684867413682656,
+          "sample_std": 0.02271731870006775
+        },
+        "qpsk_vs_gaussian_residual_covariance_relative_frobenius_error": {
+          "mean": 0.10638341841051867,
+          "median": 0.10632629696869225,
+          "q05": 0.09340156465791183,
+          "q95": 0.1209347574799317,
+          "sample_std": 0.008159948903821395
+        }
+      }
+    }
+  }
+}

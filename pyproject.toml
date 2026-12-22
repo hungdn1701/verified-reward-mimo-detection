@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "verified-reward-mimo-detection"
+version = "1.0.0"
+description = "Verified-reward training for syndrome-guided detector selection in one-bit QPSK MIMO under imperfect CSI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Hung N. Dang", email = "hungdn@ptit.edu.vn"}, {name = "Quan D. Do"}, {name = "Thang D. Phuong"}]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "matplotlib>=3.7", "torch>=2.0", "gymnasium>=0.29", "stable-baselines3>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,86 @@
+{
+  "config": {
+    "dqn": {
+      "batch_size": 64,
+      "buffer_size": 50000,
+      "exploration_final_eps": 0.05,
+      "exploration_fraction": 0.3,
+      "exploration_initial_eps": 1.0,
+      "gamma": 0.0,
+      "gradient_steps": 1,
+      "learning_rate": 0.0001,
+      "learning_starts": 1000,
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      },
+      "target_update_interval": 500,
+      "train_freq": 4
+    },
+    "episode_steps": 100,
+    "system": {
+      "channel_models": [
+        "rayleigh",
+        "umi_nlos",
+        "umi_los"
+      ],
+      "covariance_mode": "diagonal",
+      "n_code": 48,
+      "n_rx": 16,
+      "sigma2_e_range": [
+        0.0,
+        1.5
+      ],
+      "snr_db_range": [
+        -5.0,
+        10.0
+      ]
+    },
+    "timesteps": 200000,
+    "training_seed": 0,
+    "variant": {
+      "crc_width": 6,
+      "history_mode": "verified",
+      "label": "DQN verified reward and history with CRC-6",
+      "mixed_load": false,
+      "n_tx_values": [
+        8
+      ],
+      "reward_mode": "verified",
+      "serves_protocol_arms": [
+        "crc6"
+      ],
+      "variant_id": "crc6"
+    }
+  },
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "run_id": "train_crc6_seed0_200k_3e38f42",
+  "run_kind": "dqn_training",
+  "schema_version": 1,
+  "smoke": false,
+  "summary": {
+    "action_distribution": [
+      0.44383,
+      0.146945,
+      0.24942,
+      0.10499,
+      0.054815
+    ],
+    "completed_episodes": 2000,
+    "load_counts": {
+      "8": 200000
+    },
+    "mean_bp_inner_iterations_per_packet": 14.763505,
+    "mean_bp_passes_per_packet": 1.049605,
+    "mean_detector_calls_per_packet": 3.148815,
+    "mean_episode_reward": -33.642851121217014,
+    "mean_last_100_episode_reward": -38.05800124049187,
+    "scr": 0.68847,
+    "steps": 200000,
+    "tps": 0.143605,
+    "vsr": 0.149535
+  }
+}

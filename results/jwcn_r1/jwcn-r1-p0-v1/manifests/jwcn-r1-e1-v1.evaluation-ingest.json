@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "run_kind": "evaluation_evidence_ingest",
+  "protocol_id": "jwcn-r1-p0-v1",
+  "protocol_sha256": "cd30c2931bdc8d250215285b1e4097a9a519dffbf56efada29b04fb7213da8c8",
+  "plan_id": "jwcn-r1-e1-v1",
+  "plan_sha256": "e96a747de455b5ec9f5ecd58962622824ad7fda78a6f41269cfab46b7953f769",
+  "evaluation_source_commit": "c3259c75477609601560018b46beb22abbe956c0",
+  "ingest_source_commit": "fc224b9434b54a496ffe4fa2723112ff574e552a",
+  "origin": {
+    "hostname": "0e984ead-537a-4c07-9529-ed40cd1a9594",
+    "source_repo_root": "/root/dqn-mimo-jwcn-r1-c3259c7",
+    "staging_repo_root": "/root/jwcn-r1-evaluation-staging-c3259c7"
+  },
+  "archive": {
+    "filename": "jwcn-r1-evidence-c3259c7-20260825.tar.gz",
+    "remote_path": "/root/jwcn-r1-evidence-c3259c7-20260825.tar.gz",
+    "local_path_at_ingest": "C:/tmp/jwcn-r1-evidence-c3259c7-20260825.tar.gz",
+    "bytes": 93216408,
+    "sha256": "e40ae7316bf8be6eda97630957c9ecd29aff67040a83417db2b2d726d79fd054",
+    "format": "tar+gzip",
+    "scope": "results/jwcn_r1/jwcn-r1-p0-v1"
+  },
+  "file_counts": {
+    "aggregate_evaluations": 1392,
+    "dependency_snapshots": 1392,
+    "matrix_binding_files": 2,
+    "raw_evaluations": 1392,
+    "run_manifest_digests": 1392,
+    "run_manifests": 1392
+  },
+  "validation": {
+    "launch_receipt_sha256": "32876e08944990332854577ecdab03d17bba9cce8cd323c861e1006544a0cf53",
+    "matrix_binding_sha256": "e422f894ad48e2f03548a9df5ce55c0d6df20779e9f270c5ad2f4255766f52bd",
+    "run_manifest_inventory_sha256": "7779ed960691b9abbd434874f51f1025b3f30dd3cc312a178a3be1960063c115",
+    "run_count": 1392,
+    "packet_count": 6960000
+  },
+  "transfer_preserved_file_bytes": true,
+  "run_manifests_rewritten": false,
+  "complete": true
+}

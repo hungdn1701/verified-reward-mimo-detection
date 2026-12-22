@@ -1,0 +1,8 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+/paper/
+/jwcn-raw-evaluation-packets.tar.gz
+/results/jwcn_r1/jwcn-r1-p0-v1/raw/e1_*
+/results/jwcn_r1/jwcn-r1-p0-v1/raw/covariance_all*
