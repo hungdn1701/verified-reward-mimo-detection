@@ -67,6 +67,10 @@ python scripts/analyze_jwcn_r1_evaluation_matrix.py --evidence-repo-root "$PWD"
 The first command checks all 1,392 runs against their manifests. The second recomputes the endpoints,
 intervals and tests, and prints a summary without writing files.
 
+The printed `report_sha256` will not equal the stored one, because the report includes the commit of the
+repository that made it and floating-point rounding varies between machines. In our check on a second
+server, every value agreed with the stored analysis to a relative difference below 1e-8.
+
 ## Run a policy or train a new one
 
 ```bash
